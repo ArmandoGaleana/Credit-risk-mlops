@@ -1,41 +1,37 @@
-# Credit Risk MLOps - German Credit Dataset
+# Credit Risk MLOps
 
-Proyecto de Machine Learning aplicado a riesgo crediticio usando el dataset German Credit.
+Proyecto de Machine Learning para predecir riesgo crediticio utilizando el German Credit Dataset.
 
 ## Objetivo
-Predecir si un cliente representa un riesgo crediticio alto o bajo a partir de variables demográficas y financieras.
-
-## Dataset
-El proyecto utiliza el German Credit Dataset.  
-La variable objetivo es:
-
-- `risk = good` → 0
-- `risk = bad` → 1
+Desarrollar un modelo de clasificación para identificar clientes con alto riesgo de impago y desplegarlo como API.
 
 ## Tecnologías
 - Python
 - pandas
 - scikit-learn
 - FastAPI
-- joblib
+- MLflow
+- Docker
 
-## Estructura del proyecto
-- `src/`: entrenamiento, preprocessing y predicción
-- `app/`: API de inferencia
-- `models/`: modelo entrenado y métricas
-- `data/raw/`: dataset original
-
-## Modelos usados
+## Modelos
 - Logistic Regression
 - Random Forest
 
-## Métricas evaluadas
+## Métricas
 - Accuracy
 - Precision
 - Recall
 - F1-score
 - ROC-AUC
 
-## Ejecutar entrenamiento
+## Estructura
+- `src/`: entrenamiento y preprocessing
+- `app/`: API
+- `models/`: modelo entrenado (no incluido en repo)
+- `data/`: dataset (no incluido)
+
+## Ejecución
+
+Entrenamiento:
 ```bash
 python src/train.py
