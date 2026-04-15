@@ -1,0 +1,20 @@
+# entorno
+.venv/
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# datos
+data/
+
+# modelos
+models/*.pkl
+models/*.json
+
+# mlflow
+mlruns/
+
+# sistema
+.DS_Store
